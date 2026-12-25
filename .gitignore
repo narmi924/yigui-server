@@ -1,0 +1,36 @@
+# 字节码和缓存 (在任何环境下都会自动生成)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 日志和进程文件 (运行时动态生成，无备份价值)
+*.log
+*.pid
+
+# 虚拟环境 (体积巨大且与系统相关，应在新环境重新创建)
+env/
+venv/
+*.venv
+
+# IDE/编辑器特定文件 (避免干扰)
+.vscode/
+.idea/
+*.swp
+
+# Private configuration and runtime data
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.db
+*.db-*
+*.sqlite*
+*.sql
+*.backup
+*log.txt
+avatars/
+generated_models/
+generated_designs/
+tmp/
